@@ -1,10 +1,12 @@
 <?php
 use App\Middlewares\AuthMiddleware;
+use App\Controllers\IndexController;
+
 
 // Publiques
 // Flight::route('GET /login',   [AuthController::class, 'showLogin']);
 // Flight::route('POST /login',  [AuthController::class, 'login']);
-// Flight::route('GET /logout',  [AuthController::class, 'logout']);
+Flight::route('GET /',  [IndexController::class, 'showIndex']);
 
 // // Protegees (connexion requise)
 // Flight::group('', function () {
