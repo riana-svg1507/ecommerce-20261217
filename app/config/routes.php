@@ -13,3 +13,4 @@ Flight::route('GET /',  [IndexController::class, 'showIndex']);
 //     Flight::route('GET /',                      [EtudiantController::class, 'index']);
 //     Flight::route('GET /etudiant/@id:[0-9]+',   [EtudiantController::class, 'show']);
 // }, [new AuthMiddleware()]);
+    
