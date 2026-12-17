@@ -8,7 +8,7 @@ class IndexController
 {
     public function showIndex(): void
     {
-        Flight::render('index');
+        Flight::render('home');
     }
 
 

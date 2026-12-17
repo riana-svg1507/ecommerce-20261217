@@ -6,7 +6,10 @@ use App\Controllers\IndexController;
 // Publiques
 // Flight::route('GET /login',   [AuthController::class, 'showLogin']);
 // Flight::route('POST /login',  [AuthController::class, 'login']);
-Flight::route('GET /',  [IndexController::class, 'showIndex']);
+Flight::render('partials/header', ['categories' => $cats], 'header');
+Flight::render('partials/footer', [], 'footer');
+Flight::render('home', [], 'contenu');
+Flight::render('layout', ['titre' => 'Accueil']);
 
 // // Protegees (connexion requise)
 // Flight::group('', function () {
